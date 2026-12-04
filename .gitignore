@@ -1,0 +1,16 @@
+# virtual environment
+venv/
+# environmnet variables
+.env
+# python cache
+__pycache__/
+*.py[cod]
+#django
+*.log
+staticfiles/
+media/
+#IDE
+.vscode/
+# environmental files
+.env.*
+!.env.example
